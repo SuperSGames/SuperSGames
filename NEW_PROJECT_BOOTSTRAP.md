@@ -17,7 +17,7 @@
 
 - `PROJECT_TEMPLATES/MS_STORE_SUBMISSION.md` → 새 저장소 루트 `MS_STORE_SUBMISSION.md`
 - `PROJECT_TEMPLATES/AGENTS_MS_STORE_SECTION.md` → 새 저장소 `AGENTS.md` 끝에 추가
-- `PROJECT_TEMPLATES/AGENTS_ART_ASSET_SECTION.md` → 새 저장소 `AGENTS.md`에 최우선 그림 지침으로 추가
+- 아트 규칙은 중앙 UI 관련 절 링크를 추가하고 전체 템플릿 복제는 피한다.
 - **새 게임 루트 `UI.md`는 이 저장소의 경량 [UI.md](UI.md)를 복사**하고, 상세 규칙은 중앙 `PROJECT_TEMPLATES/UI.md` 링크에서 읽는다. 47KB 전문을 프로젝트마다 복제하지 않는다.
 
 ## 현재 적용 저장소
@@ -70,8 +70,8 @@
 ## 신규 프로젝트 버튼 상태 원화 검수 (문서 자동 설치 금지)
 
 - 새 게임 생성 시 필요한 범위에서 중앙 `PROJECT_TEMPLATES/UI.md`의 원화 기준을 참조한다. **`UI.md` 설치는 사용자가 문서 작업을 명시적으로 요청한 경우에만** 수행한다.
-- 모든 클릭 버튼별 normal/pressed 원화, ON/OFF 상태, selected/disabled 상태와 독립 터치 동작·아이콘·문구 레이어를 실제 게임 구현에 적용하되, `AGENTS.md`에 자동 추가하지 않는다.
-- 메인·HUD·설정·상점·결과·하단바 등의 버튼을 최신 코드에서 전수조사한 목록과 자산 상태표를 만든 뒤 그린다. 필요한 버튼과 상태를 빠뜨리면 완료 금지.
+- 신규 클릭 버튼의 normal/pressed 원화 및 필요한 상태를 구현하고 승인된 기존 상태 표현과 명시 요청 예외를 보존한다. AGENTS.md 자동 갱신은 하지 않는다.
+- 신규 전체 UI 제작에서는 실제 버튼 목록과 필요한 상태를 확인한다. 부분 수정에는 대상 요소만 확인한다. 필요한 버튼과 상태를 빠뜨리면 완료 금지.
 - 그림은 한 셀에 한 UI 원화의 한 상태만, RGBA 완전 투명, 정확한 크기, 셀 경계 2px alpha=0, 겹침 없이 검사한다. 수치·문구·알림은 코드 레이어로 분리한다.
 - 새 프로젝트에 MD 자동 설치·커밋을 요구하지 않는다. 문서 생성을 명시적으로 요청받았을 때만 해당 문서 복사·검증을 수행한다.
 

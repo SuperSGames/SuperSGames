@@ -13,4 +13,4 @@
 - Package ID, Publisher ID, 제품명, 버전, 실행 주소는 실제 화면과 실제 패키지에서 확인한다.
 - 기본 제출은 검증된 `.msixbundle` 1개로 한다. Classic 패키지는 실제 호환성 요구가 있을 때만 추가한다.
 - 빨간 validation error가 있으면 제출하지 않는다. 노란 권한 경고와 빨간 오류를 구분한다.
-- 새 프로젝트는 `SuperSGames/SuperSGames`의 `NEW_PROJECT_BOOTSTRAP.md`와 `PROJECT_TEMPLATES/MS_STORE_SUBMISSION.md`를 복사한다.
+- 신규 프로젝트의 Microsoft 제출 작업에만 중앙 `NEW_PROJECT_BOOTSTRAP.md`와 `PROJECT_TEMPLATES/MS_STORE_SUBMISSION.md`의 관련 절을 참조한다. 문서 복사는 사용자가 명시 요청한 경우에만 수행한다.
