@@ -1,9 +1,7 @@
 # 공통 작업 기준
 
-- 요청 대상만 작업하고 기존 기능·원화·좌표·세이브·설정을 보존한다. 필요한 파일만 확인한다.
-- **깃 저장 요청은 지정된 실제 파일만 저장하고 종료한다.** 저장 성공 확인은 한 번만 한다. 실패하면 오류를 짧게 알린다. 반복 업로드·커밋·검사, Base64 전문 출력, 저장을 위한 전체 MD·과거 기록 재조회 금지.
-- 일반 질문·기획·이미지 생성·컨펌은 저장 요청이 아니다. 단순 저장에 빌드·배포·버전 증가·추가 문서 작업을 붙이지 않는다.
-- MD 자동 생성·갱신·기록 누적 금지. 문서 자체의 편집 요청에만 수정한다.
-- 필요한 작업만 검증하고 미확인은 구분한다. 기존 변경 보호, 강제 푸시 및 비밀값 노출 금지.
+요청한 대상만 작업한다. 기존 기능·원화·좌표·세이브·설정을 보존한다. 필요한 자료만 확인한다.
+MD 파일 자체의 수정 요청이 없으면 MD는 변경하지 않는다. 추가 기록·문서 조사·빌드·배포는 별도 요청 범위에서만 진행한다.
+미완료와 오류는 짧게 보고한다. 기존 변경을 보호하고 비밀값을 노출하지 않는다.
 
-필요한 작업에만: [게임 위치](PROJECT_HANDOFF.md) · [UI](PROJECT_TEMPLATES/UI.md) · [배포](CLOUDFLARE_DEPLOYMENT.md) · [토스](PROJECT_TEMPLATES/TOSS_AUTOMATION.md) · [MS](PROJECT_TEMPLATES/MS_STORE_SUBMISSION.md).
+관련 작업에 필요한 경우만 참고: [게임 위치](PROJECT_HANDOFF.md) · [UI](PROJECT_TEMPLATES/UI.md) · [배포](CLOUDFLARE_DEPLOYMENT.md) · [토스](PROJECT_TEMPLATES/TOSS_AUTOMATION.md) · [MS](PROJECT_TEMPLATES/MS_STORE_SUBMISSION.md).
